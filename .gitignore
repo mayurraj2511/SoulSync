@@ -1,0 +1,32 @@
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Environment
+.env
+
+# Database Dumps
+*.sql.bak
+
+# Uploads
+backend/uploads/songs/*
+backend/uploads/covers/*
+backend/uploads/profiles/*
+
+# Keep Folder Structure
+!backend/uploads/songs/.gitkeep
+!backend/uploads/covers/.gitkeep
+!backend/uploads/profiles/.gitkeep
+
+# Node (Future)
+node_modules/
+
+# Composer (Future)
+vendor/
